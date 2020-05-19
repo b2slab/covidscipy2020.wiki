@@ -1,5 +1,5 @@
 ### Documentation of the database development process
-After logging into [the server](covidbot.upc.edu) at port 2244 with SSH we started by creating the MongoDB database, and then setting up a REST API with Eve. PyMongo and MongoDB were already installed by Alex, the professor.
+After logging into [the server](http://covidbot.upc.edu) at port 2244 with SSH we started by creating the MongoDB database, and then setting up a REST API with Eve. PyMongo and MongoDB were already installed by Alex, the professor.
 
 To run the API the following steps needs to be taken:
 1. Start the MongoDB instance by typing `mongod` 
