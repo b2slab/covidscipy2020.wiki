@@ -9,6 +9,7 @@ To run the API the following steps needs to be taken:
 ```
 curl -i http://127.0.0.1:5000/
 ```
+Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py
 
 The database can also be checked out through the Mongo shell.
 1. Make sure the MongoDB instance is running 
