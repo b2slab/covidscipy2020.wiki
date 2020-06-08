@@ -12,6 +12,6 @@ In order for the API to start correctly the MongoDB instance needs to already be
 5. Check out the code in `testDelete.py`, `testGet.py`, `testPost.py` for information on how to perform these requests in a python script. You will see you can select a user by both username or entry id. Usernames are automatically checked for uniqueness when posting.
 6. Check out the file `settings.py` to see how the objects are required to be formatted before posting. In 'testGet.py' an example dummy object is shown which could be helpful.
 7. To parse the JSON into a python dictionary use the json library, example is provided in `testDelete.py`
-8. You can also do a quick GET ALL request in the terminal: ```curl -i http://127.0.0.1:5000/```
+8. You can also do a quick GET ALL request in the terminal: ```curl -i http://127.0.0.1:5000/data?pretty```
 
 Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py` which is also where the schema for how the observations are stored in the database is configured.
