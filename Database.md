@@ -1,4 +1,3 @@
-### Database documentation
 The database is setup using a MongoDB database with an Eve Python REST API for communication.
 As of now, the API is running locally on the server. In order to use it the following steps needs to be taken:
 
