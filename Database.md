@@ -2,7 +2,7 @@
 The database is setup using a MongoDB database with an Eve Python REST API for communication.
 As of now, the API is running locally on the server. In order to use it the following steps needs to be taken:
 
-1. SSH into the server using the covidbot user, alternativeley a user with sudo permissions
+1. SSH into the server using the covidbot user, alternatively a user with sudo permissions
 2. Navigate to /covidscipy2020/PythonApi
 3. Start the API: ```python3 api.py ```
 
