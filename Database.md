@@ -14,4 +14,4 @@ In order for the API to start correctly the MongoDB instance needs to be running
 
 8. To test a GET ALL request in the terminal: ```curl -i http://127.0.0.1:5000/```
 
-Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py` which is also where the schema and rules for how the observations stored in the database is configured.
+Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py` which is also where the schema for how the observations stored in the database is configured.
