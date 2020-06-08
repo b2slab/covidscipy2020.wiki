@@ -1,19 +1,17 @@
-### Documentation of the database development process
-After logging into [the server](http://covidbot.upc.edu) at port 2244 with SSH we started by creating the MongoDB database, and then setting up a REST API with Eve. PyMongo and MongoDB were already installed by Alex, the professor.
+### Database documentation
+The database is setup using a MongoDB database with an Eve Python REST API for communication.
+As of now, the API is running locally on the server. In order to use it the following steps needs to be taken:
 
-To run the API the following steps needs to be taken:
-1. Start the MongoDB instance by typing `mongod` 
-2. Open another window, SSH into the server and and navigate to `/PythonApi`
-3. Start the api by running `api.py`. Take note of the URL which for now is `http://127.0.0.1:5000/`
-4. Open another window, SSH into the server and requests can be performed to the URL. Example:
-```
-curl -i http://127.0.0.1:5000/
-```
-Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py`
+1. SSH into the server using the covidbot user, alternativeley a user with sudo permissions
+2. Navigate to /covidscipy2020/PythonApi
+3. Start the API: ```python3 api.py ```
 
-The database can also be checked out through the Mongo shell.
-1. Make sure the MongoDB instance is running 
-2. Type `mongo` into the terminal
-3. Type `show databases` and there should be a database called CovidDatabase
-4. `use CovidDatabase`
-5. `db.test.find()` 
+In order for the API to start correctly the MongoDB instance needs to be running. It is set up as a system service which means it should already be running. If not contact an admin user so that it can be restarted since otherwise the API won't start.
+
+4. Now, open another command window and ssh into the server again.
+5. The API is running on `http://127.0.0.1:5000/data/`.
+6. Check out the code in 'testDelete.py', 'testGet.py', testPost.py' for information on how to perform these requests in a python script.
+
+8. To test a GET ALL request in the terminal: ```curl -i http://127.0.0.1:5000/```
+
+Note: The endpoints/domains and variables of the data can be configured in `/PythonApi/settings.py` which is also where the schema and rules for how the observations stored in the database is configured.
