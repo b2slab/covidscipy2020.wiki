@@ -3,7 +3,7 @@ As of now, the API is running locally on the server. In order to use it the foll
 
 1. SSH into the server using the covidbot user, alternatively a user with sudo permissions 
 ssh -p 2244 covidbot@covidbot.upc.edu
-2. Navigate to `/covidscipy2020/PythonApi`
+2. Navigate to `tmp/covidscipy2020/PythonApi`
 3. Start the API: ```python3 api.py ```. The API endpoint is now set up to be available at `http://127.0.0.1:5000/data/`
 
 In order for the API to start correctly the MongoDB instance needs to already be running. It is set up as a system service which means it should already be running, and you should not have to do anything about that. If not contact an admin user so that it can be restarted since otherwise the API won't start.
